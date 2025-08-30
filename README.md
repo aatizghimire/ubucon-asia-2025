@@ -1,4 +1,4 @@
-# TU‑HPC Ubuntu Deep Learning Demo (SLURM)
+# TU‑HPC Deep Learning Demo (SLURM)
 
 This bundle provides **ready-to-run** SLURM jobs that:
 - Create an isolated **Python virtual environment** per job,
